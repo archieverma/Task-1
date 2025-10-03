@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="hi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Photography Portfolio — Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container" role="main">
+    <article class="card" aria-labelledby="site-title">
+    <section>
+        <h1 id="site-title">Deep's Photography — Moments & Light</h1>
+        <p class="lead">
+                Every moment in life carries its own story,
+                becoming a memory to cherish forever.
+                Light gives those moments depth and beauty,
+                because without light, even the most perfect picture feels incomplete.
+                In the same way, our life’s moments truly shine only when they are touched by the right light — whether it is friendship, love, or self-belief.</p>
+
+        <div class="actions" aria-hidden="false">
+        <!-- Link as primary CTA (could be internal or external) -->
+        <a href="#gallery" class="btn" id="gallery-link" title="Go to gallery">See gallery</a>
+
+        <!-- Link that opens a styled modal -->
+        <a href="#" class="ghost" id="open-modal">Open modal info</a>
+
+        <!-- Button that triggers simple browser alert -->
+        <button class="ghost" id="js-alert" aria-pressed="false">Show quick alert</button>
+        </div>
+    </section>
+
+    <aside class="image-wrap" aria-labelledby="site-title">
+        <img src="https://picsum.photos/800/500?random=12" alt="Sample landscape photo" />
+    </aside>
+    </article>
+</main>
+
+<!-- Modal markup -->
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+    <div class="modal" role="document">
+    <h2 id="modal-title">Welcome to the gallery</h2>
+    <p> Welcome to the gallery!
+        Here you’ll find a collection of moments captured through my lens,
+        each photo telling its own story of light, color, and emotion.</p>
+        <div style="text-align:right;">
+        <button class="close" id="close-modal">Close</button>
+    </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
